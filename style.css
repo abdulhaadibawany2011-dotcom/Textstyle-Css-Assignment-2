@@ -1,0 +1,32 @@
+  .abc{
+    color: rgb(12, 98, 47);
+    background-color: aqua;
+ }
+
+ *{
+    background-color: wheat;
+ }
+
+.bbh-sans-bogle-regular {
+  font-family: "BBH Sans Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+ .def{
+    color: #0f7ce2;
+    background-color: lawngreen;
+    font-size: large;
+    font-style: italic
+ }
+
+ div {
+   text-align: center;
+   background-color: #fde4d0;
+   border: 2px solid orange;
+   font-weight: bold;
+   display: inline-block;
+   padding: 12px;
+   margin-top: 15px;
+   color: #333;
+ } 
